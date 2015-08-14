@@ -6,7 +6,7 @@ The program is designed to read a Html table from a file called input.txt (it mu
 
 # The begining of the analysis
 
-The program before analyzing the input.txt file will ask you for a reading begining point. Probably the best poit to begin the anaysis is the `<table>` tab, by the way if there is a `<tbody>` tag or something similar into the table it's better to use that a begining point for reading! The program will allow you to use custom tags but they **must not** have any kind of attribute, the must be generic! This rule will not apply to `<table>` and `<tbody>` tags, so `<table class="test">` as beging point for reading is fine an will note cause problems. 
+The program before analyzing the input.txt file will ask you for a reading begining point. Probably the best poit to begin the anaysis is the `<table>` tab, by the way if there is a `<tbody>` tag or something similar into the table it's better to use that a begining point for reading (**Note:** this will prevent the program from reading old table layout). The program will allow you to use custom tags but they **must not** have any kind of attribute, the must be generic! This rule will not apply to `<table>` and `<tbody>` tags, so `<table class="test">` as beging point for reading is fine an will note cause problems. 
 
 **Note:** the program will accept only tags witout `<` and `>`
 
