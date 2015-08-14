@@ -6,7 +6,7 @@ Il programma ha la funzione di leggere una tabella html posta nel file input.txt
 
 # L'inizio dell'analisi
 
-Il programma prima di iniziare l'analisi del file input.txt chiede un punto di inizio da cui partire.  Trattandosi di tabelle probabilmente il punto di inizio sarà il tag `<table>` tuttavia se all'interno della tabella è presente un tag `<tbody>` è consigliabile utilizzare quest'ultimo come inizio. 
+Il programma prima di iniziare l'analisi del file input.txt chiede un punto di inizio da cui partire.  Trattandosi di tabelle probabilmente il punto di inizio sarà il tag `<table>` tuttavia se all'interno della tabella è presente un tag `<tbody>` è consigliabile utilizzare quest'ultimo come inizio (**Nota:** questo potrebbe causare la mancata lettura del vecchio layout di tabella). 
 Qualora mancasse uno di questi tag, il programma accetta anche tag non predefiniti, tuttavia questi hanno una limitazione, ovvero devono essere generici. Mentre `<table>` e `<tbody>` possono essere seguiti da delle proprietà come per esempio una classe come per esempio: `<table class="test">...</table>`, il tag personalizzato non deve avere alcuna specifica altrimenti il programma non riuscirà a trovare il corrispondente tag di chiusura.   
 **Nota:** il programma accetta solo i tag senza `< >`.
 
